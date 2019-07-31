@@ -1,0 +1,1 @@
+Generators are functions that create new field values for a model. They are custom functions built for specific purposes. 
